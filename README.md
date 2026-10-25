@@ -1,320 +1,88 @@
-# 👋 Heyy moi c'est Inès 
-Bienvenue sur mon portfolio GitHub !
+<div align="center">
 
-Je suis actuellement en reconversion vers la cybersécurité et titulaire de la certification **Cisco CyberOps Associate**. Aujourd'hui, je poursuis mon parcours à travers un Bachelor **Administrateur d'Infrastructures Sécurisées (AIS)** afin d'approfondir mes connaissances en administration système, réseaux et cybersécurité.
+# 👋 Heyy, moi c'est Inès !
 
-Convaincue que la meilleure façon d'apprendre est de pratiquer, je réalise régulièrement des laboratoires, des projets personnels et des challenges techniques afin de développer mes compétences et de progresser chaque jour.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ines-saouli/)
+[![Certification](https://img.shields.io/badge/Cisco-CyberOps%20Associate-1BA1E2?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com)
 
-Ce portfolio a pour objectif de documenter mon évolution, de partager mes projets et de mettre en pratique les compétences acquises tout au long de mon apprentissage.
-
-Chaque projet présent dans ce portfolio représente une étape de mon apprentissage. Mon objectif n'est pas seulement d'apprendre à utiliser des outils, mais de comprendre leur fonctionnement et leur rôle dans la sécurisation des systèmes d'information.
+</div>
 
 ---
 
-# 🛠️ Compétences
+### 🚀 À propos de moi
+En reconversion vers la cybersécurité et titulaire de la certification **Cisco CyberOps Associate**, je prépare actuellement un **Bachelor Administrateur d'Infrastructures Sécurisées (AIS)**. 
 
-### 🐧 Systèmes
-- Linux
-- Windows
-- VirtualBox
-
-### 🌐 Réseaux
-- TCP/IP
-- Wireshark
-- Nmap
-- Firewall
-- VPN
-
-### 🔒 Cybersécurité
-- Analyse de logs
-- Gestion des vulnérabilités
-- MITRE ATT&CK
-- VirusTotal
-- Wazuh
-- ELK
-- Splunk
-
-### 💻 Langages & Outils
-- Bash
-- Git & GitHub
+Convaincue que la pratique est la clé, je conçois des **Home Labs** et des laboratoires techniques pour expérimenter le *Security-by-Design*, l'administration système rigoureuse et la réponse à incidents. Mon objectif : comprendre les mécanismes sous-joints des outils et sécuriser les architectures de bout en bout.
 
 ---
 
-# 📂 Mes projets
+### 🛠️ Compétences Techniques
 
-## 🐧 Linux Mini File Server
-**Premier laboratoire Linux**
-
-Découverte de l'administration Linux, de la gestion des utilisateurs, des groupes et des permissions.
-
-**Compétences développées :**
-- Gestion des utilisateurs
-- Gestion des groupes
-- Permissions Linux
-- Bash
-- Administration système
-
-➡️ Repository : *https://github.com/ines-saouli/linux-mini-file-server*
+| Domaine | Technologies & Outils |
+| :--- | :--- |
+| **🐧 Systèmes** | Linux, Windows Server, VirtualBox, Registre & Services Windows |
+| **🌐 Réseaux & Infra** | TCP/IP, Wireshark, Nmap, UFW, WireGuard VPN, Bind9 DNS, Nginx |
+| **🔒 Cybersécurité & SOC** | Analyse de logs, MITRE ATT&CK, Wazuh, ELK, Splunk, Security Onion, VirusTotal |
+| **🐳 Conteneurisation & DevOps** | Docker, Docker Compose, Hadolint, Trivy, SBOM, Multi-stage builds |
+| **💻 Langages & Outils** | Bash, PowerShell, Git & GitHub |
 
 ---
 
-## 🏢 StarTech Enterprise Server
-**Administration et sécurisation d'un serveur Linux d'entreprise**
+### 📂 Mes Laboratoires & Projets
 
-Mise en place d'une infrastructure Linux complète avec gestion des utilisateurs, ACL, politique de mots de passe, sauvegardes et analyse des journaux SSH.
+<details>
+<summary><b>🐧 Administration Système & Infrastructures Sécurisées (4 projets)</b></summary>
+<br>
 
-**Compétences développées :**
-- Administration Linux
-- ACL
-- Sticky Bit
-- Politique de mots de passe
-- Sauvegardes
-- Analyse de logs SSH
-- Diagnostic d'incidents
+* **[Linux Mini File Server](https://github.com/ines-saouli/linux-mini-file-server)** : Premiers pas en administration Linux, gestion des utilisateurs, groupes et permissions.
+* **[StarTech Enterprise Server (Linux)](https://github.com/ines-saouli/startech-linux-server)** : Durcissement d'un serveur d'entreprise, ACL, Sticky Bit, politiques de mots de passe et analyse de logs SSH.
+* **[StarTech Windows Server](https://github.com/ines-saouli/startech-windows-server)** : Administration standalone, PowerShell/CMD, permissions NTFS, partages SMB et audit système.
+* **[TechNova Secure Infrastructure](https://github.com/ines-saouli/technova-secure-infrastructure)** : Infrastructure complète cloisonnée (pare-feu UFW, VPN WireGuard, DNS Bind9, Nginx, Wireshark).
+</details>
 
-➡️ Repository : *https://github.com/ines-saouli/startech-linux-server*
+<details>
+<summary><b>🐳 Conteneurisation & DevSecOps (1 projet central)</b></summary>
+<br>
 
----
+* **[Docker Security Labs](https://github.com/ines-saouli/docker-labs)** : Série de 5 laboratoires axée sur l'approche *Security-by-Design*. 
+  * *Sujets couverts* : Dockerfiles optimisés & multi-stage, volumes & bind mounts, réseaux isolés, orchestration (Docker Compose & healthchecks), analyse statique (Hadolint), scan de vulnérabilités (Trivy), génération de SBOM et durcissement d'exécution (`--read-only`, `--cap-drop`).
+</details>
 
-## 🪟 StarTech Windows Server Administration
+<details>
+<summary><b>🛡️ Cybersécurité Défensive, SOC & Réponse à Incidents (2 projets)</b></summary>
+<br>
 
-Projet d'administration d'un serveur Windows Server en environnement standalone.
+* **[Linux Incident Response Lab](https://github.com/ines-saouli/linux-incident-response-lab)** : Simulation de compromission, identification d'indicateurs de compromission (IoC), confinement, durcissement (Fail2Ban, Auditd, PAM) et forensics.
+* **[Pushdo Malware Investigation](https://github.com/ines-saouli/pushdo-malware-investigation)** : Investigation d'une infection par un Trojan (niveau Tier 1 SOC) via Security Onion, Sguil, Kibana et mapping MITRE ATT&CK.
+</details>
 
-Ce laboratoire m'a permis d'administrer un serveur Windows via **PowerShell** et **CMD**, de gérer des comptes locaux, des permissions NTFS, des partages SMB, des politiques de mots de passe, des services Windows, des tâches planifiées et le registre Windows.
+<details>
+<summary><b>⚔️ Sécurité Offensive & Pentest (3 projets)</b></summary>
+<br>
 
-**Compétences développées :**
-- Windows Server
-- PowerShell
-- CMD
-- Permissions NTFS
-- Partages SMB
-- Registre Windows
-- Services Windows
-- Tâches planifiées
-- Audit système
+* **[NightOwl Media Pentest](https://github.com/ines-saouli/nightowl-media-pentest)** : Évaluation de sécurité d'une maquette multi-segments (injections SQL, LFI, JWT, déplacement latéral et élévation de privilèges).
+* **[Clinique Saint-Marcel Pentest](https://github.com/ines-saouli/clinique-saint-marcel-pentest)** : Premier rapport professionnel de test d'intrusion sur une infrastructure de santé (reconnaissance, exploitation Tomcat/FTP, analyse d'impact).
+* **[Hogwarts Legacy KOTH](https://github.com/ines-saouli/hogwarts-legacy-koth)** : Challenge King of the Hill (énumération Web, FTP anonyme, cassage de ZIP et binaire SUID).
+</details>
 
-🔗 Repository : https://github.com/ines-saouli/startech-windows-server
+<details>
+<summary><b>🏠 Home Labs & Active Directory (1 projet)</b></summary>
+<br>
 
----
-
-## 🔐 TechNova Secure Infrastructure
-
-Projet d'administration et de sécurisation d'une infrastructure Linux simulant l'environnement d'une entreprise.
-
-Ce laboratoire m'a permis de mettre en œuvre plusieurs briques essentielles d'une infrastructure sécurisée : durcissement d'un serveur Linux, configuration d'un pare-feu UFW, déploiement d'un VPN WireGuard, mise en place d'un serveur DNS Bind9, d'un serveur Web Nginx ainsi que l'analyse du trafic réseau avec Wireshark.
-
-**Compétences développées :**
-- Hardening Linux
-- UFW Firewall
-- WireGuard VPN
-- Bind9 DNS
-- Nginx
-- Analyse réseau
-- Wireshark
-- Architecture réseau
-- Sécurisation d'infrastructure
-
-🔗 Repository : https://github.com/ines-saouli/technova-secure-infrastructure
+* **[Enterprise Active Directory Home Lab](https://github.com/ines-saouli/enterprise-active-directory-lab)** : Déploiement d'un environnement virtualisé (Windows Server 2022, promotion de Domain Controller, DNS, unités d'organisation et gestion des accès).
+</details>
 
 ---
 
-## 🚨 Linux Incident Response Lab
+### 🚀 Roadmap & Prochaines Étapes
 
-Projet de réponse à incident simulant la compromission d'un serveur Linux, suivi d'une phase complète de sécurisation et d'investigation.
-
-Ce laboratoire m'a permis de découvrir les différentes étapes d'une réponse à incident : identification des indicateurs de compromission, confinement de l'attaque, sécurisation du système, mise en place de mécanismes d'audit et analyse des traces laissées sur le serveur.
-
-**Compétences développées :**
-- Incident Response
-- Linux Hardening
-- Analyse de logs
-- OpenSSH
-- Fail2Ban
-- Auditd
-- PAM
-- iptables / nftables
-- Rsyslog
-- Investigation numérique
-- Forensics
-- Sécurisation d'un serveur Linux
-
-🔗 Repository : https://github.com/ines-saouli/linux-incident-response-lab
+* **Administration & Sécurité Infra** : Validé ✅
+* **Conteneurisation & Sécurité Docker** : Validé ✅
+* **Offensive Security & Pentest** : Validé ✅
+* **Blue Team & SOC** : En cours (Wazuh, Splunk, Windows Event Logs, Detection Engineering) 🟡
 
 ---
 
-## 🦉 NightOwl Media Penetration Test
-
-Évaluation de sécurité d’une infrastructure d’entreprise fictive composée de trois segments réseau, dix machines et vingt vulnérabilités.
-
-Le projet couvre l’exploitation Web, la récupération de secrets, le déplacement latéral, l’analyse de services internes et plusieurs chemins d’élévation de privilèges.
-
-**Compétences développées :**
-- Penetration Testing
-- SQL Injection
-- LFI
-- IDOR
-- JWT Security
-- File Upload RCE
-- FTP / SSH
-- PostgreSQL
-- Samba
-- Lateral Movement
-- Privilege Escalation
-- Remediation
-
-🔗 Repository : https://github.com/ines-saouli/nightowl-media-pentest
-
----
-
-## 🏥 Clinique Saint-Marcel Penetration Test
-
-Premier rapport structuré de test d’intrusion réalisé sur une infrastructure de santé fictive.
-
-Le projet couvre la reconnaissance réseau, l’énumération Web, l’exploitation de plusieurs services vulnérables, la post-exploitation, l’analyse d’impact et la création d’un plan de remédiation priorisé.
-
-**Compétences développées :**
-- Nmap
-- Gobuster
-- Metasploit
-- Apache Tomcat
-- FTP
-- SSH
-- PostgreSQL
-- Post-Exploitation
-- Analyse des risques
-- Rédaction de rapport
-
-🔗 Repository : https://github.com/ines-saouli/clinique-saint-marcel-pentest
-
----
-
-## 🏰 Hogwarts Legacy KOTH
-
-Challenge King of the Hill basé sur une machine Linux vulnérable.
-
-Le projet couvre la reconnaissance réseau, l’analyse Web, l’exploitation d’un FTP anonyme, le cassage d’une archive ZIP, l’accès SSH et une élévation de privilèges via un binaire SUID.
-
-**Compétences développées :**
-- Nmap
-- Web Enumeration
-- FTP
-- CyberChef
-- fcrackzip
-- SSH
-- Linux Enumeration
-- SUID
-- GTFOBins
-- Privilege Escalation
-
-🔗 Repository : https://github.com/ines-saouli/hogwarts-legacy-koth
-
----
-
-## 🚨 Pushdo Malware Investigation
-
-SOC investigation performed during my Cisco CyberOps Associate training.
-
-This project simulates the work of a Tier 1 SOC Analyst investigating a Pushdo Trojan infection using Security Onion.
-
-The investigation includes alert triage, timeline reconstruction, malware analysis, IOC collection, Threat Intelligence research and incident response recommendations.
-
-### Skills developed
-
-- Security Onion
-- Sguil
-- Kibana
-- NetworkMiner
-- VirusTotal
-- Malware Investigation
-- IOC Collection
-- Threat Intelligence
-- Timeline Analysis
-- Incident Response
-- MITRE ATT&CK Mapping
-- Security Reporting
-
-🔗 Repository:
-https://github.com/ines-saouli/pushdo-malware-investigation
-
----
-
-## 🏢 Enterprise Active Directory Home Lab
-
-Deployment of a virtualized Microsoft Active Directory environment using VMware Workstation Pro and Windows Server 2022.
-
-The project covers the installation of Active Directory Domain Services, creation of a new forest and domain, Domain Controller promotion, DNS integration and the creation of a structured hierarchy of Organizational Units, users and security groups.
-
-**Skills developed:**
-- Windows Server 2022
-- VMware Workstation
-- Active Directory
-- Domain Controller Deployment
-- DNS
-- Organizational Units
-- Users and Security Groups
-- Identity and Access Management
-- Windows Administration
-
-🔗 Repository: https://github.com/ines-saouli/enterprise-active-directory-lab
-
----
-
-# 🚀 Roadmap
-
-## ✅ Administration système
-
-- ✅ Linux Mini File Server
-- ✅ StarTech Enterprise Server (Linux)
-- ✅ StarTech Windows Server
-- ✅ TechNova Secure Infrastructure
-- ✅ Linux Incident Response Lab
-
-## ✅ Offensive Security
-
-- ✅ NightOwl Media Penetration Test
-- ✅ Clinique Saint-Marcel Penetration Test
-- ✅ Hogwarts Legacy KOTH
-
-## 🔵 Blue Team & SOC
-
-- ✅ Pushdo Malware Investigation
-
-## 🏠 Home Labs
-
-- ✅ Enterprise Active Directory Home Lab
-
-## 🟡 Projets à venir
-
-- 🟡 Wazuh SIEM
-- 🟡 Splunk
-- 🟡 Windows Event Logs
-- 🟡 Detection Engineering
-- 🟡 Home Lab SOC
-
----
-
-# 🎯 Objectifs
-
-Ce portfolio évoluera au fil de mon apprentissage avec de nouveaux projets autour de :
-
-- l'administration système ;
-- la cybersécurité défensive et offensive ;
-- la supervision et la détection d'incidents ;
-- les environnements Active Directory ;
-- les SIEM ;
-- les laboratoires personnels (Home Lab).
-
----
-
-# 📚 Plateformes d'apprentissage
-
-- TryHackMe
-- Hack The Box
-- Cisco Networking Academy
-
----
-
-# 📫 Me contacter
-
-- 💼 LinkedIn : *https://www.linkedin.com/in/ines-saouli/*
-- 📧 Email : *inessaouli36@gmail.com*
+### 📫 Me contacter
+* 💼 **LinkedIn** : [Inès Saouli](https://www.linkedin.com/in/ines-saouli/)
+* 📧 **Email** : inessaouli36@gmail.com
