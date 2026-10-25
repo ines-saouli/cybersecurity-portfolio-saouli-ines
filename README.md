@@ -3,7 +3,6 @@
 # 👋 Heyy, moi c'est Inès !
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/ines-saouli/)
-[![Certification](https://img.shields.io/badge/Cisco-CyberOps%20Associate-1BA1E2?style=for-the-badge&logo=cisco&logoColor=white)](https://www.credly.com)
 
 </div>
 
