@@ -73,9 +73,6 @@ Technologies, outils et concepts abordés au cours de mes formations et de mes l
 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Docker Compose](https://img.shields.io/badge/Docker_Compose-2496ED?style=flat-square)
-![Trivy](https://img.shields.io/badge/Trivy-1904DA?style=flat-square&logo=trivy&logoColor=white)
-![Hadolint](https://img.shields.io/badge/Hadolint-30363D?style=flat-square)
-![SBOM](https://img.shields.io/badge/SBOM-30363D?style=flat-square)
 
 ### ⚔️ Sécurité offensive
 
